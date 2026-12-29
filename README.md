@@ -4,7 +4,7 @@ Live demo: https://movie-genre-classifier-fpnyexkqvgoed7o79eupbd.streamlit.app
 
 A machine learning project that predicts the genre of a movie from its title and plot summary. The model covers 27 genres and is served through an interactive Streamlit application.
 
-![App screenshot](screenshot.png)
+
 
 ## Problem
 

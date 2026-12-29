@@ -1,0 +1,5 @@
+Model,Val Accuracy,Val Macro F1
+LogReg C=10,0.6017,0.4177
+SVM C=2,0.5941,0.3919
+SVM C=3,0.5947,0.388
+SVM C=5,0.5925,0.3817

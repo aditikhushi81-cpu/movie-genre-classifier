@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1,Weighted F1,Time (s)
+Logistic Regression,0.6051,0.4278,0.6001,184.3
+Linear SVM,0.5969,0.4101,0.5909,15.9
+Naive Bayes (Complement),0.5414,0.2239,0.4648,1.0

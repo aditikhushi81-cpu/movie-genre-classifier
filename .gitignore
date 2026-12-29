@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+jupyter_runtime/
+jupyter_data/
+.vscode/
+
+# Raw dataset (large; download link goes in the README)
+data/
